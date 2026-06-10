@@ -22,12 +22,12 @@ A interface conta com um design temático escuro (*Space Dark/Neon*) e distribui
 ---
 
 ## 🛠️ Requisitos Técnicos Implementados
-O projeto foi construído do zero cobrindo todas as exigências técnicas solicitadas[cite: 1]:
-*   **Expo Router:** Navegação estruturada por abas (`Tabs`) de forma nativa e fluida[cite: 1].
-*   **Context API:** Gerenciamento de estado global para compartilhamento instantâneo dos dados dos sensores e alertas entre todas as telas[cite: 1].
-*   **AsyncStorage:** Persistência local que garante que os dados da missão não sejam perdidos mesmo se o aplicativo for encerrado no dispositivo[cite: 1].
-*   **Validação de Formulários:** Filtros lógicos que impedem inputs vazios, caracteres inválidos ou valores fora da escala de segurança de 0% a 100%[cite: 1].
-*   **Alertas Automáticos:** Lógica de negócio reativa baseada em `useEffect` para criar notificações em tempo real quando níveis críticos são atingidos[cite: 1].
+O projeto foi construído do zero cobrindo todas as exigências técnicas solicitadas:
+*   **Expo Router:** Navegação estruturada por abas (`Tabs`) de forma nativa e fluida.
+*   **Context API:** Gerenciamento de estado global para compartilhamento instantâneo dos dados dos sensores e alertas entre todas as telas.
+*   **AsyncStorage:** Persistência local que garante que os dados da missão não sejam perdidos mesmo se o aplicativo for encerrado no dispositivo.
+*   **Validação de Formulários:** Filtros lógicos que impedem inputs vazios, caracteres inválidos ou valores fora da escala de segurança de 0% a 100%.
+*   **Alertas Automáticos:** Lógica de negócio reativa baseada em `useEffect` para criar notificações em tempo real quando níveis críticos são atingidos.
 
 ---
 

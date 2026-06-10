@@ -21,7 +21,7 @@ export const MissionProvider: React.FC<{ children: React.ReactNode }> = ({ child
   const [dados, setDados] = useState<MissionData>(DADOS_INICIAIS);
   const [alertas, setAlertas] = useState<AlertMessage[]>([]);
 
-  // Carregar dados iniciais do AsyncStorage
+  // Carregando dados iniciais do AsyncStorage
   useEffect(() => {
     getMissionData().then((dadosSalvos) => {
       if (dadosSalvos) setDados(dadosSalvos);
