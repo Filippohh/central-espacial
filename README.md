@@ -1,6 +1,6 @@
 # Central de Monitoramento de Missões Espaciais 🚀
 
-Aplicativo mobile desenvolvido em **React Native + Expo** para a Global Solution da disciplina de *Cross-Platform Application Development*. O projeto simula o painel de controle e telemetria de uma missão espacial em tempo real[cite: 1].
+Aplicativo mobile desenvolvido em **React Native + Expo** para a Global Solution da disciplina de *Cross-Platform Application Development*. O projeto simula o painel de controle e telemetria de uma missão espacial em tempo real.
 
 ---
 
@@ -12,12 +12,12 @@ Aplicativo mobile desenvolvido em **React Native + Expo** para a Global Solution
 ---
 
 ## 📑 Descrição do Projeto
-O aplicativo consiste em uma central de controle que monitora três parâmetros vitais de uma missão espacial: **Gerador de Energia**, **Sinal de Comunicação** e **Estabilidade Orbital**[cite: 1]. 
+O aplicativo consiste em uma central de controle que monitora três parâmetros vitais de uma missão espacial: **Gerador de Energia**, **Sinal de Comunicação** e **Estabilidade Orbital**. 
 
-A interface conta com um design temático escuro (*Space Dark/Neon*)[cite: 1] e distribui suas funcionalidades em três abas principais coordenadas via roteamento nativo[cite: 1]:
-1.  **Painel Central (Dashboard):** Exibe o status atualizado dos sensores em tempo real[cite: 1]. Apresenta um banner de emergência piscante caso qualquer sistema entre em estado crítico[cite: 1].
-2.  **Atualizar Telemetria (Formulário):** Permite que a equipe de comando altere os dados dos sensores com validação rigorosa de limites (0 a 100%) e restrição de campos vazios[cite: 1].
-3.  **Alertas Ativos:** Listagem automática e cronometrada de todas as inconformidades críticas detectadas nos sensores do app[cite: 1].
+A interface conta com um design temático escuro (*Space Dark/Neon*) e distribui suas funcionalidades em três abas principais coordenadas via roteamento nativo:
+1.  **Painel Central (Dashboard):** Exibe o status atualizado dos sensores em tempo real. Apresenta um banner de emergência piscante caso qualquer sistema entre em estado crítico.
+2.  **Atualizar Telemetria (Formulário):** Permite que a equipe de comando altere os dados dos sensores com validação rigorosa de limites (0 a 100%) e restrição de campos vazios.
+3.  **Alertas Ativos:** Listagem automática e cronometrada de todas as inconformidades críticas detectadas nos sensores do app.
 
 ---
 
